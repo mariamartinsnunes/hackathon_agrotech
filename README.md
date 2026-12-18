@@ -67,27 +67,6 @@ A solução baseia-se na integração contínua de dados abertos para apoio à d
 
 ---
 
-## 📂 Estrutura do Projeto
-
-```text
-Hackathon_AgroTech/
-├── api/                  # Funções serverless (proxies de clima e focos de calor)
-├── css/                  # Folhas de estilo e acessibilidade
-├── dados/                # Bases tratadas (ZARC, Agrofit, etc.)
-├── docs/
-│   └── exemplos/         # Imagens de exemplo para testes (ex: phoma3.jpeg)
-├── fontes/               # Tipografia (Atkinson Hyperlegible)
-├── img/                  # Imagens e ícones do PWA
-├── js/                   # Lógica do front-end e comandos de voz
-├── modelo/               # Modelo de visão computacional (MobileNetV2)
-├── scripts/              # Scripts Python de tratamento de dados
-├── index.html            # Página principal
-├── manifest.webmanifest  # Configuração PWA
-├── sw.js                 # Service Worker (suporte offline)
-├── package.json          # Configurações e scripts do projeto
-└── .env.example          # Exemplo de variáveis de ambiente
-```
-
 ## 👥 Equipe
 
 - **Gabrielly Fernanda**
