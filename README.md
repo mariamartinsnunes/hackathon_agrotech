@@ -88,26 +88,6 @@ Hackathon_AgroTech/
 └── .env.example          # Exemplo de variáveis de ambiente
 ```
 
----
-
-## 🚀 Como Executar
-
-1. Clone o repositório:
-   ```bash
-   git clone [https://github.com/mariamartinsnunes/Hackathon_AgroTech.git](https://github.com/mariamartinsnunes/Hackathon_AgroTech.git)
-   ```
-2. Entre na pasta do projeto:
-   ```bash
-   cd Hackathon_AgroTech
-   ```
-3. Configure as variáveis de ambiente copiando o arquivo de exemplo:
-   ```bash
-   cp .env.example .env
-   ```
-4. Abra o `index.html` no navegador (ou utilize a extensão **Live Server** no VS Code) para visualizar o front-end PWA.
-
----
-
 ## 👥 Equipe
 
 - **Gabrielly Fernanda**
