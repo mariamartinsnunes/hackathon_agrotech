@@ -1,0 +1,10 @@
+{
+  "_leia": "Lista curta para a demo. Depois: trocar pela lista completa do IBGE (código + lat/lon). A localização exata da pessoa NÃO sai do aparelho: o app só escolhe o município mais perto daqui.",
+  "municipios": [
+    { "nome": "Araraquara", "uf": "SP", "geocodigo": "3503208", "lat": -21.79, "lon": -48.18 },
+    { "nome": "São Carlos", "uf": "SP", "geocodigo": "3548906", "lat": -22.02, "lon": -47.89 },
+    { "nome": "Ribeirão Preto", "uf": "SP", "geocodigo": "3543402", "lat": -21.18, "lon": -47.81 },
+    { "nome": "Franca", "uf": "SP", "geocodigo": "3516200", "lat": -20.54, "lon": -47.40 },
+    { "nome": "Campinas", "uf": "SP", "geocodigo": "3509502", "lat": -22.91, "lon": -47.06 }
+  ]
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1E4D2B">
+  <meta name="description" content="Campo Alerta: tempo, plantio, fogo e saúde do café, por voz.">
+  <title>Campo Alerta</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="app">
+    <!-- Menu lateral: aparece só no computador -->
+    <nav class="lateral" aria-label="Menu principal">
+      <a class="marca" href="#/painel" aria-label="Campo Alerta, início">
+        <img src="img/icone.svg" alt="" width="44" height="44">
+        <span>Campo Alerta</span>
+      </a>
+      <div class="lateral-links" data-menu></div>
+      <a class="lateral-falar" href="#/voz" data-icone="mic">Falar</a>
+    </nav>
+
+    <main id="conteudo" class="conteudo" tabindex="-1"></main>
+
+    <!-- Barra de baixo: aparece só no celular -->
+    <nav class="barra" aria-label="Menu" data-barra></nav>
+  </div>
+
+  <!-- Mostra o que o app está falando / ouvindo -->
+  <div class="legenda" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
